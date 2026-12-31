@@ -1,0 +1,20 @@
+{
+  "name": "pi-astra-persistent",
+  "version": "0.1.0",
+  "description": "Opt-in, session-local persistent reasoning for GPT-6.3 Astra in Pi with ChatGPT sign-in",
+  "type": "module",
+  "license": "MIT",
+  "author": "Ayagikei",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Ayagikei/pi-astra-persistent.git"
+  },
+  "homepage": "https://github.com/Ayagikei/pi-astra-persistent#readme",
+  "bugs": { "url": "https://github.com/Ayagikei/pi-astra-persistent/issues" },
+  "keywords": ["pi-package", "pi-extension", "astra", "reasoning"],
+  "engines": { "node": ">=22.19.0" },
+  "files": ["index.ts", "README.zh-CN.md", "CHANGELOG.md"],
+  "pi": { "extensions": ["./index.ts"] },
+  "scripts": { "test": "node --experimental-strip-types --test test.mjs" },
+  "peerDependencies": { "@earendil-works/pi-coding-agent": "*" }
+}
