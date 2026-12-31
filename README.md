@@ -51,4 +51,6 @@ pi remove git:github.com/Ayagikei/pi-astra-persistent@v0.1.0
 
 From a source checkout, run `npm test` with Node.js 22.19+ to run the offline tests. No dependency installation or account is needed.
 
-[MIT License](LICENSE)
+## License
+
+[MIT + NO CLAUDE (MITNC-1.0)](LICENSE) is a source-available license, not standard MIT. It excludes Anthropic and the other parties defined in Section 2(a). Under Section 2(c), independent users may choose their own tools for their own non-Anthropic purposes.

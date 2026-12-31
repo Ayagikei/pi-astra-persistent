@@ -3,7 +3,7 @@
   "version": "0.1.0",
   "description": "Opt-in, session-local persistent reasoning for GPT-6.3 Astra in Pi with ChatGPT sign-in",
   "type": "module",
-  "license": "MIT",
+  "license": "SEE LICENSE IN LICENSE",
   "author": "Ayagikei",
   "repository": {
     "type": "git",

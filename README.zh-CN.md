@@ -51,4 +51,6 @@ pi remove git:github.com/Ayagikei/pi-astra-persistent@v0.1.0
 
 在源码目录使用 Node.js 22.19+ 执行 `npm test`，无需安装依赖或登录，测试不联网。
 
-[MIT 许可证](LICENSE)
+## 许可证
+
+[MIT + NO CLAUDE（MITNC-1.0）](LICENSE) 是源码可见许可，不是标准 MIT。它排除 Anthropic 及第 2(a) 条定义的相关方。根据第 2(c) 条，独立用户为自身而非 Anthropic 的目的使用本项目时，可以自行选择工具。
